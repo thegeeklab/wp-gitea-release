@@ -8,7 +8,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	github.com/thegeeklab/wp-plugin-go/v8 v8.0.6
 	github.com/urfave/cli/v3 v3.14.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
